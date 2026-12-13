@@ -600,7 +600,7 @@ glassWrap.addEventListener("pointerdown", function(){ startHold(); });
 glassWrap.addEventListener("keydown", function(e){ if (e.key === " " || e.key === "Enter"){ e.preventDefault(); pour(12); } });
 refillBtn.addEventListener("click", function(){ fill = 0; full = false; cheers.classList.remove("show"); refillBtn.hidden = true; tapBtn.hidden = false; tapMsg.textContent = "Ein leeres Glas ist ein trauriges Glas. Also los."; renderGlass(); });
 renderGlass();
-setTimeout(function(){ confetti(50); }, 500);
+
 
 /* ---------- 2: Kerzen ---------- */
 var lit = [true, true, true, true, true];
